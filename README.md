@@ -1,21 +1,41 @@
 <div align="center">
 
-<img src="logo.png" alt="Pontual" width="96">
+<img src="logo.png" alt="Pontual" width="110">
 
 # Pontual
 
-**Cobrança automática para MEI e autônomo. Sem constrangimento, sem planilha, sem esquecer.**
+### Cobrança automática para MEI e autônomo.
+**Sem constrangimento, sem planilha, sem esquecer.**
 
-**[Abrir o Pontual](https://www.pontual.studio)** · **[Página de pré-venda](https://pontual-pre-venda.netlify.app)** · [Gênese](https://genese-site.vercel.app)
+<br>
 
-![Painel do Pontual no computador](telas/painel-desktop.webp)
+[![No ar](https://img.shields.io/badge/no%20ar-pontual.studio-2D3BF0?style=for-the-badge)](https://www.pontual.studio)
+[![Pré-venda](https://img.shields.io/badge/pr%C3%A9--venda-ver%20planos-16A34A?style=for-the-badge)](https://pontual-pre-venda.netlify.app)
+[![Gênese](https://img.shields.io/badge/feito%20pela-G%C3%AAnese-111827?style=for-the-badge)](https://genese-site.vercel.app)
+
+![React](https://img.shields.io/badge/React-TypeScript-61DAFB?logo=react&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails-7.2-CC0000?logo=rubyonrails&logoColor=white)
+![Go](https://img.shields.io/badge/Go-worker-00ADD8?logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql&logoColor=white)
+![Pix](https://img.shields.io/badge/Pix-copia%20e%20cola-32BCAD)
+![Licen%C3%A7a](https://img.shields.io/badge/c%C3%B3digo-propriet%C3%A1rio-lightgrey)
+
+<br>
+
+<img src="telas/painel-desktop.webp" alt="Painel do Pontual no computador" width="900">
+
+<br>
+
+[A dor](#-a-dor) · [O que faz](#-o-que-o-pontual-faz) · [Telas](#-telas) · [Experimente](#-experimente) · [Como é feito](#-como-é-feito) · [Status](#-status)
 
 </div>
 
-> Este repositório é a **vitrine** do Pontual: apresenta o produto, as telas e as decisões técnicas.
+> 📌 Este repositório é a **vitrine** do Pontual: apresenta o produto, as telas e as decisões técnicas.
 > O código-fonte é privado e proprietário.
 
-## A dor
+---
+
+## 😩 A dor
 
 Quem vende a prazo (mensalidade, serviço, fiado) vira cobrador sem querer. O dinheiro existe, mas chega tarde porque:
 
@@ -25,7 +45,7 @@ Quem vende a prazo (mensalidade, serviço, fiado) vira cobrador sem querer. O di
 
 O resultado é um caixa imprevisível para quem não tem folga para isso.
 
-## O que o Pontual faz
+## ✅ O que o Pontual faz
 
 O MEI cadastra o cliente e a cobrança. O Pontual cuida do resto.
 
@@ -38,21 +58,30 @@ O MEI cadastra o cliente e a cobrança. O Pontual cuida do resto.
 | **Encerra** | Marcou como paga ou cancelou, os lembretes pendentes saem da fila. |
 | **Prova** | A tela **Resultados** mostra cobranças criadas e pagas, lembretes enviados e quanto entrou depois de um lembrete. |
 
-## Telas
+## 📱 Telas
 
-| Painel (celular) | Nova cobrança |
-|---|---|
-| ![Painel no celular](telas/painel.webp) | ![Nova cobrança](telas/nova-cobranca.webp) |
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><b>Painel (celular)</b></td>
+    <td align="center"><b>Nova cobrança</b></td>
+  </tr>
+  <tr>
+    <td><img src="telas/painel.webp" alt="Painel no celular" width="330"></td>
+    <td><img src="telas/nova-cobranca.webp" alt="Nova cobrança" width="330"></td>
+  </tr>
+</table>
+</div>
 
 A versão para computador (a partir de 1024 px) tem menu lateral, resumo do mês, histórico, feed de atividade e fila de lembretes lado a lado.
 
-## Experimente
+## 🚀 Experimente
 
 1. Veja os planos, os recursos e a conversa de WhatsApp com os 3 tons na **[página de pré-venda](https://pontual-pre-venda.netlify.app)**.
 2. Abra o app em **[pontual.studio](https://www.pontual.studio)** e toque em **Ver demonstração**. A demonstração roda no navegador, com dados de exemplo.
 3. Para usar com seus clientes, crie uma conta: leva menos de um minuto.
 
-## Como é feito
+## 🛠️ Como é feito
 
 ```mermaid
 flowchart LR
@@ -79,7 +108,7 @@ Decisões que valem destacar:
 - **IA com rede de segurança.** Se a IA falha ou está desligada, o produto continua funcionando com textos prontos.
 - **Dinheiro em centavos**, datas `YYYY-MM-DD`, IDs UUID e interface em português do Brasil.
 
-## Status
+## 🧭 Status
 
 - [x] Painel mobile-first e desktop com cobranças, clientes, lembretes e resultados
 - [x] Cadastro, login, perfil e conta de demonstração
@@ -90,10 +119,10 @@ Decisões que valem destacar:
 - [ ] Validação de uso real com MEIs do Alto Tietê (em andamento)
 - [ ] Baixa automática do pagamento com PSP
 
-## Contexto
+## 🎓 Contexto
 
 Projeto criado para o **Startup Challenge UMC 2026 (Mestres da Web)**, com foco em validar o uso real com pequenos negócios do Alto Tietê. É o primeiro produto da [Gênese](https://genese-site.vercel.app).
 
-## Licença
+## ⚖️ Licença
 
 **Software proprietário.** Copyright © 2026 Matheus Lucindo. Todos os direitos reservados. O código-fonte não é público. Os textos, imagens e a marca desta página não podem ser copiados nem reutilizados sem autorização por escrito.
